@@ -1,0 +1,40 @@
+# Git
+.git
+.gitignore
+
+# 开发环境
+**/.venv
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/.ruff_cache
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# 测试
+**/tests
+**/*.test.*
+**/coverage
+
+# 文档
+*.md
+!README.md
+openspec/
+
+# 数据文件（由 volume 挂载）
+backend/data
+backend/db.sqlite3
+
+# 环境配置（容器使用环境变量）
+**/.env
+**/.env.*
+!**/.env.example
+
+# Factory
+.factory
+.serena
+.cunzhi-memory

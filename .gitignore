@@ -1,0 +1,59 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 日志
+*.log
+logs/
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# Serena MCP
+.serena/
+
+# 数据库文件
+*.db
+*.sqlite
+*.sqlite3
+
+# 测试覆盖率报告
+coverage/
+.coverage
+htmlcov/
+*.lcov
+
+# 测试临时输出
+vitest-*.txt
+.pytest_cache/
+__pycache__/
+
+# 记忆存储
+#.cunzhi-memory/
+
+# Docker 导出文件
+*.docker.tar
+
+kanban-data/
+migrate_*.py
+
+.cunzhi-memory/
+.factory/
+AGENTS.md
+openspec/
