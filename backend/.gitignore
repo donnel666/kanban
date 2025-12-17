@@ -32,8 +32,5 @@ data/
 .coverage
 htmlcov/
 
-# uv
-uv.lock
-
 # 日志
 *.log

@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "test": "vitest",
     "test:run": "vitest run",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "type-check": "vue-tsc --build --force"
   },
   "dependencies": {
     "@tiptap/core": "^2.27.1",
